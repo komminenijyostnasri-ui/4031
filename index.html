@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Expense Tracker</h1>
+        <div class="expense-form">
+            <h2>Add New Expense</h2>
+            <form>
+                <label for="expense-name">Expense Name:</label>
+                <input type="text" id="expense-name" name="expense-name" required>
+
+                <label for="expense-amount">Amount:</label>
+                <input type="number" id="expense-amount" name="expense-amount" step="0.01" required>
+
+                <label for="expense-category">Category:</label>
+                <select id="expense-category" name="expense-category">
+                    <option value="food">Food</option>
+                    <option value="transport">Transport</option>
+                    <option value="utilities">Utilities</option>
+                    <option value="entertainment">Entertainment</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <label for="expense-date">Date:</label>
+                <input type="date" id="expense-date" name="expense-date" required>
+
+                <button type="submit">Add Expense</button>
+            </form>
+        </div>
+
+        <div class="expense-list">
+            <h2>Expense List</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Amount</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Expense entries will be added here (manually or via JS) -->
+                    <tr>
+                        <td>Groceries</td>
+                        <td>$50.00</td>
+                        <td>Food</td>
+                        <td>2025-08-01</td>
+                    </tr>
+                    <tr>
+                        <td>Bus Fare</td>
+                        <td>$5.50</td>
+                        <td>Transport</td>
+                        <td>2025-08-02</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>
